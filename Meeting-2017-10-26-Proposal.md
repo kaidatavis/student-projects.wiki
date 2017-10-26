@@ -5,23 +5,27 @@ Present:
 # Agenda (to discuss)
 
 - Project proposal (Kai)
-  - Sections:
-    - Introduction/overview/background
-    - Literature review: related software, app, website, and academic publications
-    - Your project idea
-    - Plan
-    - Reference
+  - Introduction/background
+  - The problem + overview/literature review: related software, app, website, and academic publications
+  - Your (project) idea
+    - Project ideas (everyone)
+  - Plan
+    - 3 iterations: 
+      - each iteration has requirements, design, implementation, and evaluation.
+      - first iteration: paper prototype
+      - second iteration: working prototype with minimal function
+      - third iteration: fully working prototype
+    - A list of deliverables and deadlines are fine
+    - If you absolutely have to have a Gantt Chart: https://chrome.google.com/webstore/search/gantt%20chart 
   - Reference
     - Reference and citations: http://libguides.mdx.ac.uk/c.php?g=322119&p=2155071
     - Software: https://www.zotero.org/
-  - Latex:
-    - why use latex: http://www.andy-roberts.net/writing/latex/benefits
-    - tutorial: https://www.latex-tutorial.com/tutorials/
-    - tutorial: http://www.andy-roberts.net/writing/latex
 
 - Use github.com for project file and code (Kai)
 
-- Project ideas (everyone)
+- Use Latex instead of Word for all the reports: proposal, progress report, final report, and viva. 
+  - why use latex: http://www.andy-roberts.net/writing/latex/benefits
+  - tutorial: https://www.latex-tutorial.com/tutorials/
 
 # Discussion Points
 
