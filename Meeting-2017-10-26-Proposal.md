@@ -5,9 +5,16 @@ Present:
 # Agenda (to discuss)
 
 - Project proposal (Kai)
+  - Reference
+    - Reference and citations: http://libguides.mdx.ac.uk/c.php?g=322119&p=2155071
+    - Software: https://www.zotero.org/
+  - Latex:
+    - why use latex: http://www.andy-roberts.net/writing/latex/benefits
+    - tutorial: http://www.andy-roberts.net/writing/latex
+    - tutorial: https://www.latex-tutorial.com/tutorials/
+
 - Use github.com for project file and code (Kai)
-- Reference (Kai)
-- Text and code editor
+
 - Project ideas (everyone)
 
 # Discussion Points
