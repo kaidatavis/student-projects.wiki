@@ -26,6 +26,7 @@ Present:
   - 'Issues': tasks and coding issue
   - 'Projects': planning and project management
   - 'Wiki': notes, meetings, reports, and any other documentation
+  - How to use git: https://git-scm.com/book/en/v2 (first 3 chapters)
 
 - Use Latex instead of Word for all the reports: proposal, progress report, final report, and viva. 
   - why use latex: http://www.andy-roberts.net/writing/latex/benefits
