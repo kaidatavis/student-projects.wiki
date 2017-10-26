@@ -5,6 +5,12 @@ Present:
 # Agenda (to discuss)
 
 - Project proposal (Kai)
+  - Sections:
+    - Introduction/overview/background
+    - Literature review: related software, app, website, and academic publications
+    - Your project idea
+    - Plan
+    - Reference
   - Reference
     - Reference and citations: http://libguides.mdx.ac.uk/c.php?g=322119&p=2155071
     - Software: https://www.zotero.org/
