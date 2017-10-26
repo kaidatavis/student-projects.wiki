@@ -16,8 +16,8 @@ Present:
     - Software: https://www.zotero.org/
   - Latex:
     - why use latex: http://www.andy-roberts.net/writing/latex/benefits
-    - tutorial: http://www.andy-roberts.net/writing/latex
     - tutorial: https://www.latex-tutorial.com/tutorials/
+    - tutorial: http://www.andy-roberts.net/writing/latex
 
 - Use github.com for project file and code (Kai)
 
