@@ -22,6 +22,10 @@ Present:
     - Software: https://www.zotero.org/
 
 - Use github.com for project file and code (Kai)
+  - 'Code': report and implementation code
+  - 'Issues': tasks and coding issue
+  - 'Projects': planning and project management
+  - 'wiki': notes, report, and any other documentation
 
 - Use Latex instead of Word for all the reports: proposal, progress report, final report, and viva. 
   - why use latex: http://www.andy-roberts.net/writing/latex/benefits
